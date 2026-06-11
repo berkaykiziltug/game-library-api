@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../GameLibrary.Application/GameLibrary.Application.csproj" />
+  <Project Path="../GameLibrary.Domain/GameLibrary.Domain.csproj" />
+  <Project Path="../GameLibrary.Persistence/GameLibrary.Persistence.csproj" />
+  <Project Path="GameLibraryProjectAPI.csproj" />
+</Solution>
